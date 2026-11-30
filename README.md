@@ -37,6 +37,4 @@ class Profile {
   <a href = "mailto:cristopherruotolo@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/cristopher-altrão-ruotolo-b09416134/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
  
-  ![Snake animation](https://github.com/cristopherruotolo/cristopherruotolo/blob/output/github-contribution-grid-snake.svg)
- 
 </div>
