@@ -1,6 +1,6 @@
 30 lines (26 sloc)  3.1 KB
 
-## Olá eu sou a Cristopher Altrão Ruotolo, Estudante e Desenvolvedor de Sistemas!
+## Olá eu sou a Cristopher Altrão Ruotolo, Desenvolvedor de Software!
 ```kotlin
 class Profile {
     val nickname = "Menix"
